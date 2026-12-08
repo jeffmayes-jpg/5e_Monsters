@@ -4,11 +4,14 @@ A collection of original monsters designed for **Dungeons & Dragons 5th Edition*
 
 ## Monsters
 
-### Uber Dragon
-A powerful, adaptable dragon with six wings and exceptional aerial maneuverability.
-
 ### Abyssal Uber Dragon
 An aquatic counterpart to the Uber Dragon, featuring specialized fins, sensory appendages, and a powerful air-blast breath weapon.
+
+### Goroth
+A gorilla, elephant, and human hybrid. Its human-shaped ears are a defining feature.
+
+### Uber Dragon
+A powerful, adaptable dragon with six wings and exceptional aerial maneuverability.
 
 ## Available Documents
 
@@ -19,7 +22,7 @@ Each monster is provided in two document formats:
 
 ## Design Notes
 
-The monsters include five age categories:
+The two Uber Dragons include five age categories:
 
 - Wyrmling
 - Young
@@ -28,4 +31,3 @@ The monsters include five age categories:
 - Greatwyrm
 
 These entries are original homebrew creations and are not official Wizards of the Coast publications.
-
