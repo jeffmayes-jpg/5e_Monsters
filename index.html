@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Original homebrew monsters for Dungeons & Dragons 5th Edition: the Uber Dragon and Abyssal Uber Dragon.">
+<meta name="description" content="Original homebrew monsters for Dungeons & Dragons 5th Edition: Abyssal Uber Dragon, Goroth, and Uber Dragon.">
 <title>5E Monsters | Uber Dragon & Abyssal Uber Dragon</title>
 <style>
 :root{color-scheme:dark;--bg:#08131d;--panel:#102433;--panel2:#142e3d;--ink:#f3f4ed;--muted:#b6c5c9;--gold:#e6c77a;--aqua:#72d5e5;--line:#34505d}
@@ -18,7 +18,7 @@ nav{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;padding:17px 0;b
 section{padding:54px 0}
 .section-title{text-align:center;margin:0 0 12px;font-size:2rem}
 .intro{text-align:center;color:var(--muted);max-width:720px;margin:0 auto 32px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 16px 40px #0003}
 .symbol{height:150px;border-radius:12px;margin:-8px -8px 22px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 55%,#31596a,#102431 70%)}
 .symbol svg{width:100%;height:100%;max-height:150px}
@@ -47,28 +47,13 @@ footer p{margin:6px}
 </div>
 </header>
 <nav class="wrap" aria-label="Main navigation">
-<a href="#monsters">The Dragons</a><a href="#downloads">Document Formats</a>
+<a href="#monsters">The Monsters</a><a href="#downloads">Document Formats</a>
 </nav>
 <main class="wrap">
 <section id="monsters">
-<h2 class="section-title">Meet the Dragons</h2>
-<p class="intro">Each dragon is presented from Wyrmling through Greatwyrm, with a complete set of age-based statistics and abilities.</p>
+<h2 class="section-title">Meet the Monsters</h2>
+<p class="intro">Each creature is presented with its complete entry, including statistics, abilities, and supporting details.</p>
 <div class="cards">
-<article class="card">
-<div class="symbol" aria-hidden="true">
-<svg viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#e6c77a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M78 125 Q135 18 230 92 Q295 15 378 76 Q420 100 467 69 Q438 125 377 119 Q300 164 228 118 Q150 170 78 125Z"/><path d="M215 93 Q180 27 135 25 Q160 70 174 104 M240 91 Q255 28 310 18 Q288 65 273 99 M300 113 Q355 45 402 45 Q384 86 348 116"/><path d="M80 124 Q43 104 32 77 Q70 83 97 105 M78 125 Q50 145 35 157 M140 142 l-8 22 m24-18 -2 20 m28-19 4 18 M338 132 l-5 20 m24-22 5 20"/></g><circle cx="76" cy="113" r="5" fill="#72d5e5"/></svg>
-</div>
-<h3>Uber Dragon</h3>
-<p>A versatile, six-winged dragon with exceptional aerial maneuverability, formidable physical attacks, and a breath weapon whose element and shape can vary with each use.</p>
-<div class="tags"><span class="tag">Aerial</span><span class="tag">Six wings</span><span class="tag">Fire · Cold · Lightning</span></div>
-<div class="downloads" id="downloads">
-<strong>Download the monster entry</strong>
-<div class="links">
-<a class="btn primary" href="Uber%20Dragon.odt" download>LibreOffice · ODT</a>
-<a class="btn" href="Uber%20Dragon%20Word.docx" download>Microsoft Word · DOCX</a>
-</div>
-</div>
-</article>
 <article class="card">
 <div class="symbol" aria-hidden="true">
 <svg viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#72d5e5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M55 110 Q112 50 206 88 Q292 45 390 91 Q440 113 482 75 Q452 137 385 125 Q285 155 205 118 Q120 155 55 110Z"/><path d="M210 88 Q180 42 140 18 Q155 65 174 96 M255 84 Q282 32 334 19 Q309 65 286 91 M315 111 Q368 53 421 51 Q397 91 359 119"/><path d="M56 110 Q22 90 18 64 Q55 73 78 98 M82 126 Q57 148 39 156 M140 130 l-6 22 m23-20 -1 20 m20-18 4 18 M350 127 l-5 20 m24-18 5 19"/></g><path d="M94 97 Q60 44 28 32 M99 103 Q66 69 37 62 M105 110 Q76 95 49 93" fill="none" stroke="#e6c77a" stroke-width="3"/><circle cx="58" cy="101" r="5" fill="#e6c77a"/></svg>
@@ -76,7 +61,7 @@ footer p{margin:6px}
 <h3>Abyssal Uber Dragon</h3>
 <p>The aquatic counterpart: a streamlined dragon with dorsal, lateral, and caudal fins, sensitive chin appendages, and a directed blast of compressed air.</p>
 <div class="tags"><span class="tag">Aquatic</span><span class="tag">Amphibious</span><span class="tag">Telepathy</span></div>
-<div class="downloads">
+<div class="downloads" id="downloads">
 <strong>Download the monster entry</strong>
 <div class="links">
 <a class="btn primary" href="Abyssal%20Uber%20Dragon.odt" download>LibreOffice · ODT</a>
@@ -84,11 +69,41 @@ footer p{margin:6px}
 </div>
 </div>
 </article>
+<article class="card">
+<div class="symbol" aria-hidden="true">
+<svg viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#e6c77a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M100 118 Q135 65 205 78 Q260 36 330 78 Q390 72 430 115 Q390 145 320 130 Q245 158 180 130 Q130 145 100 118Z"/><path d="M170 82 Q140 42 110 38 M210 78 Q230 34 265 25 M320 85 Q360 46 395 50"/><path d="M145 128 l-12 24 25-8 M205 133 l-6 23 22-13 M345 128 l12 22 12-18"/></g><circle cx="140" cy="101" r="5" fill="#72d5e5"/></svg>
+</div>
+<h3>Goroth</h3>
+<p>A gorilla, elephant, and human hybrid, combining traits of all three. Its human-shaped ears are a defining feature.</p>
+<div class="tags"><span class="tag">Hybrid</span><span class="tag">Huge</span><span class="tag">5E Creature</span></div>
+<div class="downloads">
+<strong>Download the monster entry</strong>
+<div class="links">
+<a class="btn primary" href="Goroth.odt" download>LibreOffice · ODT</a>
+<a class="btn" href="Goroth%20Word.docx" download>Microsoft Word · DOCX</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="symbol" aria-hidden="true">
+<svg viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#e6c77a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M78 125 Q135 18 230 92 Q295 15 378 76 Q420 100 467 69 Q438 125 377 119 Q300 164 228 118 Q150 170 78 125Z"/><path d="M215 93 Q180 27 135 25 Q160 70 174 104 M240 91 Q255 28 310 18 Q288 65 273 99 M300 113 Q355 45 402 45 Q384 86 348 116"/><path d="M80 124 Q43 104 32 77 Q70 83 97 105 M78 125 Q50 145 35 157 M140 142 l-8 22 m24-18 -2 20 m28-19 4 18 M338 132 l-5 20 m24-22 5 20"/></g><circle cx="76" cy="113" r="5" fill="#72d5e5"/></svg>
+</div>
+<h3>Uber Dragon</h3>
+<p>A versatile, six-winged dragon with exceptional aerial maneuverability, formidable physical attacks, and a breath weapon whose element and shape can vary with each use.</p>
+<div class="tags"><span class="tag">Aerial</span><span class="tag">Six wings</span><span class="tag">Fire · Cold · Lightning</span></div>
+<div class="downloads">
+<strong>Download the monster entry</strong>
+<div class="links">
+<a class="btn primary" href="Uber%20Dragon.odt" download>LibreOffice · ODT</a>
+<a class="btn" href="Uber%20Dragon%20Word.docx" download>Microsoft Word · DOCX</a>
+</div>
+</div>
+</article>
 </div>
 </section>
 <section>
 <h2 class="section-title">Five Stages of Life</h2>
-<p class="intro">Both dragons share the same age categories: Wyrmling, Young, Adult, Ancient, and Greatwyrm.</p>
+<p class="intro">The two Uber Dragons share the same age categories: Wyrmling, Young, Adult, Ancient, and Greatwyrm. Goroth has its own creature entry.</p>
 <div class="note"><strong>About this collection:</strong> These are original homebrew creations for Dungeons &amp; Dragons 5th Edition, using the 2024 rules as their design foundation. They are unofficial and are not affiliated with or endorsed by Wizards of the Coast.</div>
 </section>
 </main>
