@@ -7,6 +7,9 @@ A collection of original monsters designed for **Dungeons & Dragons 5th Edition*
 ### Abyssal Uber Dragon
 An aquatic counterpart to the Uber Dragon, featuring specialized fins, sensory appendages, and a powerful air-blast breath weapon.
 
+### Lepidragon
+A butterfly-winged dragon with receptive and projective empathy, innate illusion magic, erratic flight, and four wing-color-dependent breath manifestations.
+
 ### Goroth
 A gorilla, elephant, and human hybrid. Its human-shaped ears are a defining feature.
 
@@ -31,3 +34,6 @@ The two Uber Dragons include five age categories:
 - Greatwyrm
 
 These entries are original homebrew creations and are not official Wizards of the Coast publications.
+
+### Lepidragon
+The complete Lepidragon entry is available on the [Lepidragon page](https://jeffmayes-jpg.github.io/5e_Monsters/Lepidragon.html).
