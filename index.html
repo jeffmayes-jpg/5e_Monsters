@@ -21,7 +21,7 @@ section{padding:54px 0}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 16px 40px #0003}
 .symbol{height:150px;border-radius:12px;margin:-8px -8px 22px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 55%,#31596a,#102431 70%)}
-.symbol svg{width:100%;height:100%;max-height:150px}
+.symbol svg{width:100%;height:100%;max-height:150px}.symbol img{width:100%;height:100%;object-fit:contain;display:block}
 .card h3{font-size:1.65rem;margin:0 0 8px}
 .card p{color:var(--muted);margin:0 0 20px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
@@ -54,28 +54,7 @@ footer p{margin:6px}
 <h2 class="section-title">Meet the Monsters</h2>
 <p class="intro">Each creature is presented with its complete entry, including statistics, abilities, and supporting details.</p>
 <div class="cards">\n<article class="card" id="lepidragon">
-<div class="symbol" aria-hidden="true">
-<svg viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg">
-<g stroke-linecap="round" stroke-linejoin="round">
-<g fill="#b9a0dc" fill-opacity=".78" stroke="#eee4ff" stroke-width="3">
-<path d="M247 86 C196 9 92 9 42 49 C22 91 76 139 184 118 C208 113 228 101 247 86Z"/>
-<path d="M273 86 C324 9 428 9 478 49 C498 91 444 139 336 118 C312 113 292 101 273 86Z"/>
-<path d="M247 97 C190 92 130 121 112 159 C174 167 223 139 247 97Z"/>
-<path d="M273 97 C330 92 390 121 408 159 C346 167 297 139 273 97Z"/>
-</g>
-<g fill="none" stroke="#634c88" stroke-width="3">
-<path d="M247 86 Q165 51 64 57 M247 86 Q173 91 92 119 M247 86 Q197 28 132 23 M273 86 Q355 51 456 57 M273 86 Q347 91 428 119 M273 86 Q323 28 388 23"/>
-<path d="M247 97 Q179 116 126 151 M273 97 Q341 116 394 151"/>
-</g>
-<path d="M198 100 Q224 74 267 85 Q299 93 319 112 Q294 133 261 130 Q230 128 198 100Z" fill="#b8a0d8" stroke="#e8ddf6" stroke-width="4"/>
-<path d="M198 100 Q176 91 162 101 Q178 116 198 111Z" fill="#b8a0d8" stroke="#e8ddf6" stroke-width="3"/>
-<path d="M163 101 Q149 80 136 83 M164 103 Q148 115 135 113" fill="none" stroke="#e8ddf6" stroke-width="3"/>
-<circle cx="174" cy="99" r="3.5" fill="#4a9ec4"/>
-<path d="M232 124 l-12 22 15 -5 M284 125 l10 21 8 -8" fill="none" stroke="#b8a0d8" stroke-width="5"/>
-<path d="M318 111 Q353 128 378 111 Q363 146 330 133" fill="none" stroke="#b8a0d8" stroke-width="5"/>
-</g>
-</svg>
-</div>
+<div class="symbol"><img src="Lepidragon.jpg" alt="Lepidragon with butterfly wings" loading="lazy"></div>
 <h3>Lepidragon</h3>
 <p>A gentle, intelligent butterfly-winged dragon with erratic aerial maneuverability, receptive and projective empathy, innate illusion magic, and four rare-to-common breath manifestations.</p>
 <div class="tags"><span class="tag">Five life stages</span><span class="tag">Illusion · Empathy</span><span class="tag">CR 1/2–14</span></div>
@@ -89,7 +68,7 @@ footer p{margin:6px}
 </div>
 </article>
 \n<article class="card" id="archdragons">
-<div class="symbol" aria-hidden="true"><div style="font-size:4rem;color:#e6c77a">♢</div></div>
+<div class="symbol"><img src="Archdragons.jpg" alt="Archdragon illustration" loading="lazy"></div>
 <h3>Archdragons</h3>
 <p>An original 5E-compatible dragon distinguished by its individuality and unpredictability. No two Archdragons need share the same nature, purposes, or behavior.</p>
 <div class="tags"><span class="tag">Five life stages</span><span class="tag">Elemental breath</span><span class="tag">CR 10–28</span></div>
@@ -100,7 +79,7 @@ footer p{margin:6px}
 </article>
 
 <article class="card" id="trihelical">
-<div class="symbol" aria-hidden="true"><div style="font-size:4rem;color:#72d5e5">✧</div></div>
+<div class="symbol"><img src="Trihelical-Creature.jpg" alt="Trihelical Creature illustration" loading="lazy"></div>
 <h3>Trihelical Creature</h3>
 <p>A three-sexed monstrosity with three independent sensory stations, three elemental tentacles, and a tripod stance.</p>
 <div class="tags"><span class="tag">Three sexes</span><span class="tag">Fire · Cold · Lightning</span><span class="tag">CR 8</span></div>
@@ -110,9 +89,7 @@ footer p{margin:6px}
 </div></div>
 </article>
 <article class="card">
-<div class="symbol" aria-hidden="true">
-<svg viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#72d5e5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M55 110 Q112 50 206 88 Q292 45 390 91 Q440 113 482 75 Q452 137 385 125 Q285 155 205 118 Q120 155 55 110Z"/><path d="M210 88 Q180 42 140 18 Q155 65 174 96 M255 84 Q282 32 334 19 Q309 65 286 91 M315 111 Q368 53 421 51 Q397 91 359 119"/><path d="M56 110 Q22 90 18 64 Q55 73 78 98 M82 126 Q57 148 39 156 M140 130 l-6 22 m23-20 -1 20 m20-18 4 18 M350 127 l-5 20 m24-18 5 19"/></g><path d="M94 97 Q60 44 28 32 M99 103 Q66 69 37 62 M105 110 Q76 95 49 93" fill="none" stroke="#e6c77a" stroke-width="3"/><circle cx="58" cy="101" r="5" fill="#e6c77a"/></svg>
-</div>
+<div class="symbol"><img src="Abyssal-Uber-Dragon.jpg" alt="Abyssal Uber Dragon illustration" loading="lazy"></div>
 <h3>Abyssal Uber Dragon</h3>
 <p>The aquatic counterpart: a streamlined dragon with dorsal, lateral, and caudal fins, sensitive chin appendages, and a directed blast of compressed air.</p>
 <div class="tags"><span class="tag">Aquatic</span><span class="tag">Amphibious</span><span class="tag">Telepathy</span></div>
@@ -125,9 +102,7 @@ footer p{margin:6px}
 </div>
 </article>
 <article class="card">
-<div class="symbol" aria-hidden="true">
-<svg viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#e6c77a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M100 118 Q135 65 205 78 Q260 36 330 78 Q390 72 430 115 Q390 145 320 130 Q245 158 180 130 Q130 145 100 118Z"/><path d="M170 82 Q140 42 110 38 M210 78 Q230 34 265 25 M320 85 Q360 46 395 50"/><path d="M145 128 l-12 24 25-8 M205 133 l-6 23 22-13 M345 128 l12 22 12-18"/></g><circle cx="140" cy="101" r="5" fill="#72d5e5"/></svg>
-</div>
+<div class="symbol"><img src="Goroth.jpg" alt="Goroth illustration" loading="lazy"></div>
 <h3>Goroth</h3>
 <p>A gorilla, elephant, and human hybrid, combining traits of all three. Its human-shaped ears are a defining feature.</p>
 <div class="tags"><span class="tag">Hybrid</span><span class="tag">Huge</span><span class="tag">5E Creature</span></div>
@@ -140,9 +115,7 @@ footer p{margin:6px}
 </div>
 </article>
 <article class="card">
-<div class="symbol" aria-hidden="true">
-<svg viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#e6c77a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M78 125 Q135 18 230 92 Q295 15 378 76 Q420 100 467 69 Q438 125 377 119 Q300 164 228 118 Q150 170 78 125Z"/><path d="M215 93 Q180 27 135 25 Q160 70 174 104 M240 91 Q255 28 310 18 Q288 65 273 99 M300 113 Q355 45 402 45 Q384 86 348 116"/><path d="M80 124 Q43 104 32 77 Q70 83 97 105 M78 125 Q50 145 35 157 M140 142 l-8 22 m24-18 -2 20 m28-19 4 18 M338 132 l-5 20 m24-22 5 20"/></g><circle cx="76" cy="113" r="5" fill="#72d5e5"/></svg>
-</div>
+<div class="symbol"><img src="Uber-Dragon.jpg" alt="Uber Dragon illustration" loading="lazy"></div>
 <h3>Uber Dragon</h3>
 <p>A versatile, six-winged dragon with exceptional aerial maneuverability, formidable physical attacks, and a breath weapon whose element and shape can vary with each use.</p>
 <div class="tags"><span class="tag">Aerial</span><span class="tag">Six wings</span><span class="tag">Fire · Cold · Lightning</span></div>
